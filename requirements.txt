@@ -1,0 +1,17 @@
+# Dependencias del proyecto
+# Instalar todo desde la raíz del repositorio:
+#   pip install -r requirements.txt
+
+# Recolección de datos (src/)
+openai>=1.50.0
+anthropic>=0.40.0
+python-dotenv>=1.0.0
+pyperclip>=1.8.0
+openpyxl>=3.1.0
+
+# Análisis (notebooks/)
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+jupyterlab>=4.0
